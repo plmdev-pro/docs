@@ -94,10 +94,6 @@
         "href": "https://tally.so/r/44KLeB"
       },
       {
-        "label": "Linkedin",
-        "href": "https://www.linkedin.com/company/proximagreen"
-      },
-      {
         "label": "Console",
         "href": "https://console.proxima.green"
       },
@@ -126,12 +122,11 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "linkedin": "https://www.linkedin.com/company/proximagreen"
     }
   },
   "banner": {
-    "content": "Test banner"
+    "content": "Test banner",
+    "dismissible": false
   }
 }
