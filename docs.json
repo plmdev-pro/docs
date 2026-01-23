@@ -91,11 +91,19 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "https://tally.so/r/44KLeB"
       },
       {
         "label": "Linkedin",
         "href": "https://www.linkedin.com/company/proximagreen"
+      },
+      {
+        "label": "Console",
+        "href": "https://console.proxima.green"
+      },
+      {
+        "label": "App",
+        "href": "https://chat.proxima.green/"
       }
     ],
     "primary": {
@@ -122,5 +130,8 @@
       "github": "https://github.com/mintlify",
       "linkedin": "https://linkedin.com/company/mintlify"
     }
+  },
+  "banner": {
+    "content": "test"
   }
 }
